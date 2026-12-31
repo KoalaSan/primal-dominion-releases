@@ -1,6 +1,8 @@
-## 0.11.3 — Combate sin paneles invasivos
-- Vida, energía y ámbar compactos en una esquina; minimapa pequeño en la otra.
-- Controles translúcidos y pictogramas de las armas, esquiva, poder, cambio y acción contextual.
-- Se eliminan barra permanente de armas, consejos, grandes paneles de estadísticas, títulos persistentes y etiquetas repetidas.
-- Pausa discreta con información de arma, reliquias, mapa y salida. Sin cambios de reglas ni protocolo LAN v3.
-- Pruebas de toque en seis formatos de pantalla, expediciones completas y TCP; cartas conservadas.
+## 0.11.4 — La expedición se amplía
+- Cámara cenital ortográfica próxima (75°), seguimiento suave del explorador en ambos ejes: personajes y combate mucho más visibles.
+- 12 armas prehistóricas, arsenal consultable en el campamento, iconos/sonidos diferenciados.
+- Cofres reales de ámbar y fósiles, mercader con compras usando ámbar, santuarios con tres ofrendas compartidas.
+- Dilofosaurios lanzan proyectiles esquivables. Entra por las puertas caminando hacia ellas o mediante el botón contextual.
+- Nuevos modelos 3D originales, nueve efectos Foley y HUD despejado.
+- Pruebas: 158 salas, partidas solo/cooperativo, economía sin recompensas duplicadas, TCP, render real GLES en 20:9 y 16:9.
+- Expedición LAN v4: actualiza los dos móviles a esta versión. Cartas y progreso conservados.
