@@ -1,8 +1,7 @@
-## 0.11.4 — La expedición se amplía
-- Cámara cenital ortográfica próxima (75°), seguimiento suave del explorador en ambos ejes: personajes y combate mucho más visibles.
-- 12 armas prehistóricas, arsenal consultable en el campamento, iconos/sonidos diferenciados.
-- Cofres reales de ámbar y fósiles, mercader con compras usando ámbar, santuarios con tres ofrendas compartidas.
-- Dilofosaurios lanzan proyectiles esquivables. Entra por las puertas caminando hacia ellas o mediante el botón contextual.
-- Nuevos modelos 3D originales, nueve efectos Foley y HUD despejado.
-- Pruebas: 158 salas, partidas solo/cooperativo, economía sin recompensas duplicadas, TCP, render real GLES en 20:9 y 16:9.
-- Expedición LAN v4: actualiza los dos móviles a esta versión. Cartas y progreso conservados.
+## 0.11.5 — Campamento, exploradores y arte de KayKit
+- Campamento 3D recorrible para seleccionar uno de ocho exploradores originales; portal de aventura, arsenal y cooperativo.
+- Ocho habilidades realmente distintas, estadísticas iniciales y equipo propios; ambos jugadores LAN eligen independientemente.
+- 14 módulos/muebles de KayKit Dungeon Remastered, cuatro modelos riggeados de KayKit Adventurers adaptados a ocho clases y retratos 3D propios; texturas de piedra y madera de Poly Haven (CC0). El suelo y las paredes usan materiales reales; todo funciona sin Internet.
+- Cámara ortográfica 68° desde arriba, seguimiento cercano, números de daño/curación breves; Rex lanza círculos de diez orbes y abanicos de nueve, dilofosaurio alfa abanicos de cinco.
+- Pruebas: ocho habilidades, campamento y ocho puestos accesibles, dos héroes distintos por TCP, partidas completas solo y cooperativo, 158 salas, modelos/animaciones/recursos verificados y render real GLES.
+- Expedición LAN v5: ambos móviles necesitan 0.11.5. Conserva cartas, partidas de cartas y progreso local.
