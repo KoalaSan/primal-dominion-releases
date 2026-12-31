@@ -22,9 +22,19 @@ jobs:
           n=m['apk']; assert re.fullmatch(r'PrimalDominion-\d+\.\d+\.\d+-Native-alpha\.apk',n)
           p=s/n
           if not p.exists():
-              parts=sorted(s.glob('apk.part.*'));assert parts
+              import urllib.request
+              delta=json.loads((s/'patch.json').read_text())
+              bv=delta['baseVersion'];assert re.fullmatch(r'\d+\.\d+\.\d+',bv)
+              url=f'https://github.com/KoalaSan/primal-dominion-releases/releases/download/v{bv}/PrimalDominion-{bv}-Native-alpha.apk'
+              with urllib.request.urlopen(url,timeout=60) as response: base=response.read(60_000_000)
+              assert hashlib.sha256(base).hexdigest()==delta['baseSha256']
+              raw=b''.join(part.read_bytes() for part in sorted(s.glob('patch.part.*')))
+              assert hashlib.sha256(raw).hexdigest()==delta['literalSha256']
               with p.open('wb') as out:
-                  for part in parts: out.write(part.read_bytes())
+                  for kind,offset,length in delta['ops']:
+                      source=base if kind=='copy' else raw
+                      assert kind in ('copy','data') and 0<=offset<=len(source) and length>=0 and offset+length<=len(source)
+                      out.write(source[offset:offset+length])
           assert p.stat().st_size==m['size'] and hashlib.sha256(p.read_bytes()).hexdigest()==m['sha256']
           assert (s/'update.sig').stat().st_size==256
           v=m['versionName'].replace('-native-alpha','');assert re.fullmatch(r'\d+\.\d+\.\d+',v)
